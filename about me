@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name – Freelance Writer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            line-height: 1.6;
+            padding: 0 20px;
+            color: #333;
+        }
+        h1, h2 {
+            color: #111;
+        }
+        hr {
+            margin: 20px 0;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>[Your Name] — Freelance Writer & Ghostwriter</h1>
+
+    <div class="section">
+        <h2>About Me</h2>
+        <p>I’m a versatile writer who delivers clean, engaging content designed to help brands and individuals communicate clearly. I specialize in blog posts, social media content, newsletters, creative writing, and sales copy. My style is professional yet friendly, and I adapt to any tone you need.</p>
+    </div>
+
+    <div class="section">
+        <h2>Services</h2>
+        <ul>
+            <li>Blog Writing</li>
+            <li>Social Media Ghostwriting</li>
+            <li>Email Newsletters</li>
+            <li>Copywriting & Product Descriptions</li>
+            <li>Creative Writing</li>
+            <li>Editing & Proofreading</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Rates</h2>
+        <ul>
+            <li>Blog posts: $25–50</li>
+            <li>Social posts: $10–20 each</li>
+            <li>Email newsletters: $20–40</li>
+            <li>Editing: $10 per 1,000 words</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Writing Samples</h2>
+        <h3>1. Blog Sample — “The Hidden Power of Small Habits”</h3>
+        <p>Most people think success comes from huge decisions, but the truth... (add full sample)</p>
+
+        <h3>2. Social Media Thread — Productivity Tips</h3>
+        <p>5 tiny productivity tweaks...</p>
+
+        <h3>3. Email Newsletter — “A Small Reminder You Needed Today”</h3>
+        <p>You don’t have to do everything at once...</p>
+
+        <h3>4. Creative Writing — “The Coffee Shop Window”</h3>
+        <p>The storm hit right as Mia stepped inside...</p>
+
+        <h3>5. Sales Copy — Hydriva Bottle</h3>
+        <p>If staying hydrated actually felt easy...</p>
+    </div>
+
+    <div class="section">
+        <h2>Contact</h2>
+        <p>Email: yourname@email.com</p>
+        <p>Available on Upwork, Fiverr, and social media.</p>
+    </div>
+
+</body>
+</html>
